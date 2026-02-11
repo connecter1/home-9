@@ -1,0 +1,13 @@
+import { Router } from "express";
+const router = Router();
+
+import { createRestaurant, getAllRestaurants, findNearbyRestaurants, getRestaurantById, updateRestaurant, deleteRestaurant } from "../controllers/restaurantController.js";
+
+router.post("/restaurants", createRestaurant);
+router.get("/restaurants", getAllRestaurants);
+router.get("/restaurants/nearby", findNearbyRestaurants);
+router.get("/restaurants/:id", getRestaurantById);
+router.put("/restaurants/:id", updateRestaurant);
+router.delete("/restaurants/:id", deleteRestaurant);
+
+export default router;
